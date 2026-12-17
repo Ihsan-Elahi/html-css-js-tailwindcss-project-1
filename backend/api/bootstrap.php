@@ -35,6 +35,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'OPTIONS') {
 
 $isProduction = getenv('APP_ENV') === 'production';
 ini_set('session.use_strict_mode', '1');
+session_name(defined('API_SESSION_NAME') ? API_SESSION_NAME : 'PHPSESSID');
 session_set_cookie_params([
     'lifetime' => 0,
     'path' => '/',

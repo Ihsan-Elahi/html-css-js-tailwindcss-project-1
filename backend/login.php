@@ -66,7 +66,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <body class="font-body antialiased">
     <main class="admin-login-page">
       <section class="admin-login-card" aria-labelledby="admin-login-title">
-        <a class="admin-login-brand" href="../frontend/index.html">
+        <a class="admin-login-brand" href="../frontend/index.php">
           <img src="images/mission-logo.png" alt="">
           <span>Mission Fertilizers</span>
         </a>
@@ -91,7 +91,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             Sign in to admin
           </button>
         </form>
-        <a class="admin-back-link" href="../frontend/index.html">← Back to storefront</a>
+        <a class="admin-back-link" href="../frontend/index.php">← Back to storefront</a>
       </section>
     </main>
     <script>window.lucide?.createIcons();</script>

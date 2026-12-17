@@ -50,7 +50,7 @@ $navigation = [
           <?php endforeach; ?>
         </nav>
         <div class="admin-sidebar-bottom">
-          <a href="../frontend/index.html"><i data-lucide="store" aria-hidden="true"></i>View storefront</a>
+          <a href="../frontend/index.php"><i data-lucide="store" aria-hidden="true"></i>View storefront</a>
           <form method="post" action="logout.php">
             <?= csrf_field() ?>
             <button type="submit"><i data-lucide="log-out" aria-hidden="true"></i>Sign out</button>
